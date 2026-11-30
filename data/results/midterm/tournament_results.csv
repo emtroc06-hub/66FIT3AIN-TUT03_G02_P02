@@ -1,0 +1,5 @@
+matchup,num_games,agent1_name,agent1_wins,agent1_win_rate,agent1_avg_nodes,agent1_avg_time_ms,agent2_name,agent2_wins,agent2_win_rate,agent2_avg_nodes,agent2_avg_time_ms,draws,draw_rate,pruning_efficiency_pct
+RandomAgent vs Minimax (d=2),50,RandomAgent,0,0.0,1.0,0.0017834238900357616,Minimax (d=2),50,100.0,54.43765903307888,2.335924421775963,0,0.0,
+Minimax (d=3) vs AlphaBeta (d=3),50,Minimax (d=3),0,0.0,252.97619047619048,13.000215231884448,AlphaBeta (d=3),0,0.0,138.3095238095238,6.994093331242246,50,100.0,45.32705882352942
+AlphaBeta (d=2) vs AlphaBeta (d=4),50,AlphaBeta (d=2),25,50.0,30.51851851851852,1.3676239981281535,AlphaBeta (d=4),25,50.0,514.8148148148148,23.002042666215587,0,0.0,
+AlphaBeta (d=4) vs AlphaBeta (d=6),50,AlphaBeta (d=4),25,50.0,513.0526315789474,24.606247473459103,AlphaBeta (d=6),25,50.0,6783.763157894737,322.8539828424293,0,0.0,

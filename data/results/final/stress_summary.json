@@ -1,0 +1,191 @@
+[
+  {
+    "depth": 1,
+    "kind": "win",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 0.2,
+    "max_nodes": 8,
+    "peak_kb": 1.9
+  },
+  {
+    "depth": 1,
+    "kind": "block",
+    "solved": 24,
+    "total": 40,
+    "worst_ms": 0.1,
+    "max_nodes": 8,
+    "peak_kb": 1.9
+  },
+  {
+    "depth": 1,
+    "kind": "fork",
+    "solved": 38,
+    "total": 40,
+    "worst_ms": 0.1,
+    "max_nodes": 8,
+    "peak_kb": 1.9
+  },
+  {
+    "depth": 2,
+    "kind": "win",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 0.5,
+    "max_nodes": 35,
+    "peak_kb": 2.2
+  },
+  {
+    "depth": 2,
+    "kind": "block",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 0.7,
+    "max_nodes": 57,
+    "peak_kb": 2.2
+  },
+  {
+    "depth": 2,
+    "kind": "fork",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 0.5,
+    "max_nodes": 42,
+    "peak_kb": 2.2
+  },
+  {
+    "depth": 3,
+    "kind": "win",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 3.7,
+    "max_nodes": 344,
+    "peak_kb": 2.5
+  },
+  {
+    "depth": 3,
+    "kind": "block",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 3.1,
+    "max_nodes": 284,
+    "peak_kb": 2.5
+  },
+  {
+    "depth": 3,
+    "kind": "fork",
+    "solved": 39,
+    "total": 40,
+    "worst_ms": 2.6,
+    "max_nodes": 211,
+    "peak_kb": 2.5
+  },
+  {
+    "depth": 4,
+    "kind": "win",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 11.8,
+    "max_nodes": 918,
+    "peak_kb": 2.7
+  },
+  {
+    "depth": 4,
+    "kind": "block",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 34.0,
+    "max_nodes": 2153,
+    "peak_kb": 2.7
+  },
+  {
+    "depth": 4,
+    "kind": "fork",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 7.7,
+    "max_nodes": 642,
+    "peak_kb": 2.7
+  },
+  {
+    "depth": 5,
+    "kind": "win",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 88.3,
+    "max_nodes": 8859,
+    "peak_kb": 3.0
+  },
+  {
+    "depth": 5,
+    "kind": "block",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 58.1,
+    "max_nodes": 6039,
+    "peak_kb": 3.0
+  },
+  {
+    "depth": 5,
+    "kind": "fork",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 41.2,
+    "max_nodes": 4110,
+    "peak_kb": 3.0
+  },
+  {
+    "depth": 6,
+    "kind": "win",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 205.3,
+    "max_nodes": 22894,
+    "peak_kb": 3.2
+  },
+  {
+    "depth": 6,
+    "kind": "block",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 591.5,
+    "max_nodes": 58581,
+    "peak_kb": 3.2
+  },
+  {
+    "depth": 6,
+    "kind": "fork",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 120.9,
+    "max_nodes": 11436,
+    "peak_kb": 3.2
+  },
+  {
+    "depth": 7,
+    "kind": "win",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 2259.6,
+    "max_nodes": 223931,
+    "peak_kb": 3.5
+  },
+  {
+    "depth": 7,
+    "kind": "block",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 1230.9,
+    "max_nodes": 129922,
+    "peak_kb": 3.5
+  },
+  {
+    "depth": 7,
+    "kind": "fork",
+    "solved": 40,
+    "total": 40,
+    "worst_ms": 740.8,
+    "max_nodes": 60912,
+    "peak_kb": 3.5
+  }
+]

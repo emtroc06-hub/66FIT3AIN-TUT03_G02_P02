@@ -1,0 +1,6 @@
+agent_a,agent_b,games,a_wins,draws,b_wins,a_nodes_per_move,b_nodes_per_move,a_ms_per_move,b_ms_per_move
+Random,Alpha-Beta d=2,50,0,0,50,1,28.5,0.0,0.29
+Minimax d=3,Alpha-Beta d=3,50,25,0,25,312.0,121.5,3.57,1.34
+Alpha-Beta d=2,Alpha-Beta d=4,50,17,10,23,23.3,295.1,0.25,2.86
+Alpha-Beta d=4,Alpha-Beta d=6,50,12,3,35,287.3,3230.1,2.9,32.17
+Alpha-Beta d=5,Alpha-Beta d=7,50,13,3,34,1264.4,13135.9,12.83,127.9
